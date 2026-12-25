@@ -1,0 +1,21 @@
+# Data (download creditcard.csv from Kaggle, do not commit it)
+data/
+*.csv
+!sample_transactions.csv
+
+# Trained artifacts
+models/
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
